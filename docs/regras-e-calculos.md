@@ -95,6 +95,7 @@ O mínimo de 10 registros e a exclusão do R² da regra vêm de um estudo de sim
 |---|---|
 | `scripts/simulate_prediction.py` | Simula atletas com comportamento conhecido e ruído do tamanho da variação real de nadadores, e mede se o modelo recupera a tendência (8 cenários) |
 | `scripts/simulate_record_count.py` | Mede a confiabilidade do selo conforme o número de registros (6 a 20) e compara três regras |
+| `scripts/compare_models.py` | Compara a Regressão Linear com Árvore de Decisão, Random Forest e XGBoost nos 8 cenários simulados, com as mesmas entradas e a mesma avaliação (MAE e MAPE no teste e erro do registro seguinte); exige o `requirements-dev.txt` |
 | `scripts/seed_simulated.py` | Cria atletas simulados para demonstração, só no banco local |
 | `scripts/validate_metrics.py` | Compara as métricas do sistema com o cálculo manual feito com dados reais (protocolo em `docs/validacao/README.md`) |
 
